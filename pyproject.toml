@@ -18,3 +18,14 @@ dependencies = [
 
 [tool.fastapi]
 entrypoint = "main:app"
+
+
+
+[tool.setuptools]
+py-modules = ["main"]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["backend*"]
+exclude = ["frontend*"]
